@@ -1,0 +1,35 @@
+====================================================================
+  PSU TELEMETRY APP (ESP32 + INA219) - IMPORTANTE LEER
+====================================================================
+
+1. ESTRUCTURA DEL PROYECTO
+- codigo esp32/               -> Firmware (.ino) para cargar en la placa ESP32.
+- PsuTelemetryApp-beta 1.0.py -> Aplicacion principal de telemetria para PC.
+- run_app.bat                 -> Menu de inicio rapido para ejecutar o compilar.
+
+2. REQUISITOS PREVIOS EN WINDOWS
+- Tener Python 3 instalado (durante la instalacion, marcar la casilla
+  "Add Python to PATH").
+- Instalar las librerias que utiliza el script (por ejemplo pyserial,
+  customtkinter, matplotlib, etc.) mediante pip desde CMD si aun no
+  estan en el sistema.
+
+3. COMO USAR LA APLICACION EN PC
+1) Descarga el repositorio (Code -> Download ZIP) y descomprimilo en una
+   carpeta de tu PC.
+2) Hace doble clic en "run_app.bat".
+3) Elegi una opcion en el menu:
+   - Opcion [1]: Ejecuta la aplicacion directamente sin dejar ventana de
+     consola abierta.
+   - Opcion [2]: Instala PyInstaller (si falta) y compila un ejecutable
+     independiente dentro de la carpeta "dist\PsuTelemetryApp.exe".
+
+   Nota: Si elegis la Opcion [1] y la ventana no abre, ejecuta en CMD
+   dentro de la carpeta del proyecto:
+   python "PsuTelemetryApp-beta 1.0.py"
+   para ver en pantalla si falta instalar alguna libreria.
+
+4. CARGA DEL FIRMWARE EN EL ESP32
+1) Entra a la carpeta "codigo esp32" y abri el archivo .ino con Arduino IDE.
+2) Selecciona tu modelo de placa ESP32 y el puerto COM correspondiente.
+3) Subi el codigo a la placa y verifica las conexiones I2C con el modulo INA219.nda).
